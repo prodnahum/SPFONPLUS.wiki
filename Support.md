@@ -1,6 +1,6 @@
-SPF ON + — Support Guide
+SPF ON Plus — Support Guide
 
-Welcome to SPF ON +! This document explains the single, streamlined way to get help and share feedback so you can keep your sun‑safety experience running smoothly.
+Welcome to SPF ON Plus! This document explains the single, streamlined way to get help and share feedback so you can keep your sun‑safety experience running smoothly.
 
 1  Need help right now?
 
@@ -16,7 +16,7 @@ Bug reports • Account or billing issues • Feature requests • General quest
 
 1–2 business days
 
-Tip: Attach screenshots or a short screen‑recording to help us diagnose issues faster. Please include your iOS version and app version (found in Settings → About → SPF ON + Version).
+Tip: Attach screenshots or a short screen‑recording to help us diagnose issues faster. Please include your iOS version and app version (found in Settings → About → SPF ON Plus Version).
 
 2  Frequently Asked Questions
 
@@ -38,7 +38,7 @@ We’ll acknowledge within one business day and keep you updated until a fix shi
 
 4  Requesting Features
 
-Have an idea to make SPF ON + better? Email us with the subject line Feature Request – <your idea>. We review requests monthly and publish a public roadmap in our newsletter.
+Have an idea to make SPF ON Plus better? Email us with the subject line Feature Request – <your idea>. We review requests monthly and publish a public roadmap in our newsletter.
 
 5  Troubleshooting Checklist
 
@@ -52,7 +52,7 @@ Force‑quit → relaunch. Still stuck? Reinstall (your data is backed up via i
 
 Notifications not arriving
 
-iOS Settings → Notifications → SPF ON + → ensure Allow Notifications is on.
+iOS Settings → Notifications → SPF ON Plus → ensure Allow Notifications is on.
 
 Location error
 
