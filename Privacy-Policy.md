@@ -1,10 +1,10 @@
-SPF ON + — Privacy Policy
+SPF ON Plus — Privacy Policy
 
 Last updated:  2 May 2025*
 
  1.  Our guiding principle
 
-SPF ON + is a purely on‑device utility. We don’t collect, store, transmit, or share any personal data—ever. Everything the app needs to function (your name, your location if you choose to use it, your timer history) remains securely in Apple’s iOS sandbox on your device and never leaves it.
+SPF ON Plus is a purely on‑device utility. We don’t collect, store, transmit, or share any personal data—ever. Everything the app needs to function (your name, your location if you choose to use it, your timer history) remains securely in Apple’s iOS sandbox on your device and never leaves it.
 
 
 2.  What stays on your device
@@ -37,7 +37,7 @@ All information stays inside iOS’s protected sandbox and, if you set one up, b
 
 5.  Children’s privacy
 
-With no data collection, SPF ON + poses no privacy risk to users of any age. Nevertheless, the app is intended for general audiences and provides only general sun‑safety information.
+With no data collection, SPF ON Plus poses no privacy risk to users of any age. Nevertheless, the app is intended for general audiences and provides only general sun‑safety information.
 
 
 6.  Changes to this policy
@@ -52,8 +52,8 @@ Questions? Email [support@spfonplus.com](mailto:support@spfonplus.com). We respo
 
 Medical‑Advice Disclaimer
 
-SPF ON + offers general sun‑safety information. It is not medical or dermatological advice.For personalized health guidance, consult a qualified healthcare professional. Use the app as a convenient utility, not as a substitute for professional judgment.
+SPF ON Plus offers general sun‑safety information. It is not medical or dermatological advice.For personalized health guidance, consult a qualified healthcare professional. Use the app as a convenient utility, not as a substitute for professional judgment.
 
 
 
-Thank you for using SPF ON + and practising safe sun!
+Thank you for using SPF ON Plus and practising safe sun!
